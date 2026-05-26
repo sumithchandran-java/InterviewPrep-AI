@@ -1,0 +1,2442 @@
+[
+  {
+    "title": "Concatenation of Array",
+    "lcId": 1929,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Running Sum of 1D Array",
+    "lcId": 1480,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Remove Duplicates from Sorted Array",
+    "lcId": 26,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Remove Element",
+    "lcId": 27,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "lcId": 121,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Plus One",
+    "lcId": 66,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Missing Number",
+    "lcId": 268,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Majority Element",
+    "lcId": 169,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Contains Duplicate",
+    "lcId": 217,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Move Zeroes",
+    "lcId": 283,
+    "difficulty": "EASY",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Maximum Subarray",
+    "lcId": 53,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Product of Array Except Self",
+    "lcId": 238,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Subarray Sum Equals K",
+    "lcId": 560,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Continuous Subarray Sum",
+    "lcId": 523,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Container With Most Water",
+    "lcId": 11,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "3Sum",
+    "lcId": 15,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "4Sum",
+    "lcId": 18,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Sort Colors",
+    "lcId": 75,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Maximum Average Subarray I",
+    "lcId": 643,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Minimum Size Subarray Sum",
+    "lcId": 209,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Max Consecutive Ones III",
+    "lcId": 1004,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Binary Subarrays With Sum",
+    "lcId": 930,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Find All Numbers Disappeared in an Array",
+    "lcId": 448,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Find the Duplicate Number",
+    "lcId": 287,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Rotate Image",
+    "lcId": 48,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Spiral Matrix",
+    "lcId": 54,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Set Matrix Zeroes",
+    "lcId": 73,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Search a 2D Matrix",
+    "lcId": 74,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Game of Life",
+    "lcId": 289,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Spiral Matrix II",
+    "lcId": 59,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Maximum Sum Circular Subarray",
+    "lcId": 918,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Minimum Operations to Reduce X to Zero",
+    "lcId": 1658,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Count Number of Nice Subarrays",
+    "lcId": 1248,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Subarray Sums Divisible by K",
+    "lcId": 974,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Longest Mountain in Array",
+    "lcId": 845,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Boats to Save People",
+    "lcId": 881,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Valid Triangle Number",
+    "lcId": 611,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Squares of a Sorted Array",
+    "lcId": 977,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Find Pivot Index",
+    "lcId": 724,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Array Partition I",
+    "lcId": 561,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Can Place Flowers",
+    "lcId": 605,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Find Lucky Integer",
+    "lcId": 1394,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Relative Sort Array",
+    "lcId": 1122,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Check If Array Is Sorted and Rotated",
+    "lcId": 1752,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Product of Array Except Self (Revisit)",
+    "lcId": 238,
+    "difficulty": "MEDIUM",
+    "category": "ARRAYS",
+    "companies": "Google,Amazon,Microsoft,Adobe,TCS,Infosys",
+    "tags": "array"
+  },
+  {
+    "title": "Valid Anagram",
+    "lcId": 242,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Two Sum",
+    "lcId": 1,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Intersection of Two Arrays",
+    "lcId": 349,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Happy Number",
+    "lcId": 202,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "First Unique Character in a String",
+    "lcId": 387,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Group Anagrams",
+    "lcId": 49,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Longest Consecutive Sequence",
+    "lcId": 128,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Subarray Sum Equals K",
+    "lcId": 560,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Contiguous Array",
+    "lcId": 525,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Top K Frequent Elements",
+    "lcId": 347,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Bulls and Cows",
+    "lcId": 299,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Minimum Index Sum of Two Lists",
+    "lcId": 599,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Sort Characters By Frequency",
+    "lcId": 451,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Ransom Note",
+    "lcId": 383,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Find Duplicate Subtrees",
+    "lcId": 652,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Design HashMap",
+    "lcId": 706,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Design HashSet",
+    "lcId": 705,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Number of Good Pairs",
+    "lcId": 1512,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Longest Palindrome",
+    "lcId": 409,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Unique Number of Occurrences",
+    "lcId": 1207,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Check Array Formation",
+    "lcId": 1640,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Destination City",
+    "lcId": 1436,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Count Items Matching Rule",
+    "lcId": 1773,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Find Words Formed by Characters",
+    "lcId": 1160,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Maximum Number of Balloons",
+    "lcId": 1189,
+    "difficulty": "EASY",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Subarray Sum Equals K (Re-solve)",
+    "lcId": 560,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Continuous Subarray Sum (Revisit)",
+    "lcId": 523,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Count Good Meals",
+    "lcId": 1711,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Pairs of Songs Divisible by 60",
+    "lcId": 1010,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Brick Wall",
+    "lcId": 554,
+    "difficulty": "MEDIUM",
+    "category": "HASHING",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "hash-table"
+  },
+  {
+    "title": "Valid Palindrome",
+    "lcId": 125,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Reverse String",
+    "lcId": 344,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Reverse Words in a String",
+    "lcId": 151,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Longest Common Prefix",
+    "lcId": 14,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Roman to Integer",
+    "lcId": 13,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Integer to Roman",
+    "lcId": 12,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Longest Palindromic Substring",
+    "lcId": 5,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Find All Anagrams in a String",
+    "lcId": 438,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Decode String",
+    "lcId": 394,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "String to Integer",
+    "lcId": 8,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Multiply Strings",
+    "lcId": 43,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Word Break",
+    "lcId": 139,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Zigzag Conversion",
+    "lcId": 6,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Valid Parenthesis String",
+    "lcId": 678,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Repeated Substring Pattern",
+    "lcId": 459,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Longest Happy Prefix",
+    "lcId": 1392,
+    "difficulty": "HARD",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Remove All Adjacent Duplicates II",
+    "lcId": 1209,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Count and Say",
+    "lcId": 38,
+    "difficulty": "MEDIUM",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Implement strStr",
+    "lcId": 28,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Check If Strings Are Equivalent",
+    "lcId": 1662,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Sorting the Sentence",
+    "lcId": 1859,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Goal Parser Interpretation",
+    "lcId": 1678,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Truncate Sentence",
+    "lcId": 1816,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Reverse Prefix of Word",
+    "lcId": 2000,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Defanging an IP Address",
+    "lcId": 1108,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Split a String in Balanced Strings",
+    "lcId": 1221,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Maximum Words in Sentences",
+    "lcId": 2114,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Check If Word Equals Summation",
+    "lcId": 1880,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Count Asterisks",
+    "lcId": 2315,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Valid Palindrome II",
+    "lcId": 680,
+    "difficulty": "EASY",
+    "category": "STRINGS",
+    "companies": "Google,Amazon,Adobe",
+    "tags": "string"
+  },
+  {
+    "title": "Valid Parentheses",
+    "lcId": 20,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Min Stack",
+    "lcId": 155,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Implement Stack using Queues",
+    "lcId": 225,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Implement Queue using Stacks",
+    "lcId": 232,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Next Greater Element I",
+    "lcId": 496,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Next Greater Element II",
+    "lcId": 503,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Daily Temperatures",
+    "lcId": 739,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Online Stock Span",
+    "lcId": 901,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Evaluate Reverse Polish Notation",
+    "lcId": 150,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Asteroid Collision",
+    "lcId": 735,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Remove K Digits",
+    "lcId": 402,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Simplify Path",
+    "lcId": 71,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Decode String (Stack)",
+    "lcId": 394,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Sum of Subarray Minimums",
+    "lcId": 907,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Maximal Rectangle",
+    "lcId": 85,
+    "difficulty": "HARD",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Design Circular Queue",
+    "lcId": 622,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Backspace String Compare",
+    "lcId": 844,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Baseball Game",
+    "lcId": 682,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Remove Outermost Parentheses",
+    "lcId": 1021,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Make The String Great",
+    "lcId": 1544,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Build an Array with Stack Operations",
+    "lcId": 1441,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Final Prices With Discount",
+    "lcId": 1475,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Removing Stars From a String",
+    "lcId": 2390,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Maximum Nesting Depth",
+    "lcId": 1614,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Design Browser History",
+    "lcId": 1472,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Implement Deque",
+    "lcId": 9999,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Front Middle Back Queue",
+    "lcId": 1670,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Crawler Log Folder",
+    "lcId": 1598,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Remove Adjacent Duplicates",
+    "lcId": 1047,
+    "difficulty": "EASY",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Check Valid Parenthesis String",
+    "lcId": 678,
+    "difficulty": "MEDIUM",
+    "category": "STACK_AND_QUEUE",
+    "companies": "Amazon,Microsoft,Adobe",
+    "tags": "stack,queue"
+  },
+  {
+    "title": "Reverse Linked List",
+    "lcId": 206,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Middle of the Linked List",
+    "lcId": 876,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Linked List Cycle",
+    "lcId": 141,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Linked List Cycle II",
+    "lcId": 142,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "lcId": 21,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Remove Nth Node From End",
+    "lcId": 19,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Add Two Numbers",
+    "lcId": 2,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Palindrome Linked List",
+    "lcId": 234,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Intersection of Two Linked Lists",
+    "lcId": 160,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Reorder List",
+    "lcId": 143,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Rotate List",
+    "lcId": 61,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Odd Even Linked List",
+    "lcId": 328,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Copy List with Random Pointer",
+    "lcId": 138,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Delete Node in a Linked List",
+    "lcId": 237,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Design Linked List",
+    "lcId": 707,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Split Linked List in Parts",
+    "lcId": 725,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Remove Zero Sum Consecutive Nodes",
+    "lcId": 1171,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Swapping Nodes in a Linked List",
+    "lcId": 1721,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Flatten Multilevel DLL",
+    "lcId": 430,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Insertion Sort List",
+    "lcId": 147,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Sort List",
+    "lcId": 148,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Partition List",
+    "lcId": 86,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Merge Nodes Between Zeros",
+    "lcId": 2181,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Remove Duplicates from Sorted List",
+    "lcId": 83,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Remove Duplicates II",
+    "lcId": 82,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Convert Binary Number in LL",
+    "lcId": 1290,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Maximum Twin Sum",
+    "lcId": 2130,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Reverse Linked List II",
+    "lcId": 92,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Delete Middle Node",
+    "lcId": 2095,
+    "difficulty": "MEDIUM",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Remove Linked List Elements",
+    "lcId": 203,
+    "difficulty": "EASY",
+    "category": "LINKED_LIST",
+    "companies": "Amazon,Google,Microsoft",
+    "tags": "linked-list"
+  },
+  {
+    "title": "Fibonacci Number",
+    "lcId": 509,
+    "difficulty": "EASY",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Climbing Stairs",
+    "lcId": 70,
+    "difficulty": "EASY",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Pow(x,n)",
+    "lcId": 50,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Subsets",
+    "lcId": 78,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Subsets II",
+    "lcId": 90,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Permutations",
+    "lcId": 46,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Permutations II",
+    "lcId": 47,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Combination Sum",
+    "lcId": 39,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Combination Sum II",
+    "lcId": 40,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Generate Parentheses",
+    "lcId": 22,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Letter Combinations",
+    "lcId": 17,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Palindrome Partitioning",
+    "lcId": 131,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Restore IP Addresses",
+    "lcId": 93,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Word Search",
+    "lcId": 79,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Combination Sum III",
+    "lcId": 216,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Beautiful Arrangement",
+    "lcId": 526,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Binary Watch",
+    "lcId": 401,
+    "difficulty": "EASY",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Gray Code",
+    "lcId": 89,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Matchsticks to Square",
+    "lcId": 473,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Fair Distribution of Cookies",
+    "lcId": 2305,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Split String Into Max Unique",
+    "lcId": 1593,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Letter Tile Possibilities",
+    "lcId": 1079,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Max Length Concatenated String",
+    "lcId": 1239,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Unique BST II",
+    "lcId": 95,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Path with Maximum Gold",
+    "lcId": 1219,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Lexicographically Largest Sequence",
+    "lcId": 1718,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "All Paths Source to Target",
+    "lcId": 797,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Partition to K Equal Subsets",
+    "lcId": 698,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Count Sorted Vowel Strings",
+    "lcId": 1641,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Sequential Digits",
+    "lcId": 1291,
+    "difficulty": "MEDIUM",
+    "category": "RECURSION_AND_BACKTRACKING",
+    "companies": "Google,Microsoft,Adobe",
+    "tags": "recursion,backtracking"
+  },
+  {
+    "title": "Binary Tree Inorder Traversal",
+    "lcId": 94,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Preorder Traversal",
+    "lcId": 144,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Postorder Traversal",
+    "lcId": 145,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Maximum Depth",
+    "lcId": 104,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Diameter of Binary Tree",
+    "lcId": 543,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Balanced Binary Tree",
+    "lcId": 110,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Same Tree",
+    "lcId": 100,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Symmetric Tree",
+    "lcId": 101,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Path Sum",
+    "lcId": 112,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Path Sum II",
+    "lcId": 113,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Level Order Traversal",
+    "lcId": 102,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Zigzag Level Order",
+    "lcId": 103,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Right Side View",
+    "lcId": 199,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Lowest Common Ancestor",
+    "lcId": 236,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Build Tree Pre+In",
+    "lcId": 105,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Validate BST",
+    "lcId": 98,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Kth Smallest BST",
+    "lcId": 230,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Convert Sorted Array to BST",
+    "lcId": 108,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "BST Iterator",
+    "lcId": 173,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Count Complete Tree Nodes",
+    "lcId": 222,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Flatten Binary Tree",
+    "lcId": 114,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Nodes Distance K",
+    "lcId": 863,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Unique BST",
+    "lcId": 96,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Maximum Width Binary Tree",
+    "lcId": 662,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "House Robber III",
+    "lcId": 337,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Vertical Order Traversal",
+    "lcId": 987,
+    "difficulty": "HARD",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Find Duplicate Subtrees (Tree)",
+    "lcId": 652,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Sum Root to Leaf",
+    "lcId": 129,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Binary Tree Paths",
+    "lcId": 257,
+    "difficulty": "EASY",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Count Good Nodes",
+    "lcId": 1448,
+    "difficulty": "MEDIUM",
+    "category": "TREES",
+    "companies": "Google,Amazon,Microsoft",
+    "tags": "tree,binary-search-tree"
+  },
+  {
+    "title": "Binary Search",
+    "lcId": 704,
+    "difficulty": "EASY",
+    "category": "BINARY_SEARCH",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "binary_search"
+  },
+  {
+    "title": "Search in Rotated Sorted Array",
+    "lcId": 33,
+    "difficulty": "MEDIUM",
+    "category": "BINARY_SEARCH",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "binary_search"
+  },
+  {
+    "title": "Find Minimum in Rotated Sorted Array",
+    "lcId": 153,
+    "difficulty": "MEDIUM",
+    "category": "BINARY_SEARCH",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "binary_search"
+  },
+  {
+    "title": "Koko Eating Bananas",
+    "lcId": 875,
+    "difficulty": "MEDIUM",
+    "category": "BINARY_SEARCH",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "binary_search"
+  },
+  {
+    "title": "Split Array Largest Sum",
+    "lcId": 410,
+    "difficulty": "HARD",
+    "category": "BINARY_SEARCH",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "binary_search"
+  },
+  {
+    "title": "Kth Largest Element",
+    "lcId": 215,
+    "difficulty": "MEDIUM",
+    "category": "HEAP",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "heap"
+  },
+  {
+    "title": "Top K Frequent Elements (Heap)",
+    "lcId": 347,
+    "difficulty": "MEDIUM",
+    "category": "HEAP",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "heap"
+  },
+  {
+    "title": "Find Median from Data Stream",
+    "lcId": 295,
+    "difficulty": "HARD",
+    "category": "HEAP",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "heap"
+  },
+  {
+    "title": "Number of Islands",
+    "lcId": 200,
+    "difficulty": "MEDIUM",
+    "category": "GRAPHS",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "graphs"
+  },
+  {
+    "title": "Rotting Oranges",
+    "lcId": 994,
+    "difficulty": "MEDIUM",
+    "category": "GRAPHS",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "graphs"
+  },
+  {
+    "title": "Course Schedule",
+    "lcId": 207,
+    "difficulty": "MEDIUM",
+    "category": "GRAPHS",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "graphs"
+  },
+  {
+    "title": "Course Schedule II",
+    "lcId": 210,
+    "difficulty": "MEDIUM",
+    "category": "GRAPHS",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "graphs"
+  },
+  {
+    "title": "House Robber",
+    "lcId": 198,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "House Robber II",
+    "lcId": 213,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Coin Change",
+    "lcId": 322,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Unique Paths",
+    "lcId": 62,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Unique Paths II",
+    "lcId": 63,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Minimum Path Sum",
+    "lcId": 64,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Longest Increasing Subsequence",
+    "lcId": 300,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Longest Common Subsequence",
+    "lcId": 1143,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Partition Equal Subset Sum",
+    "lcId": 416,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Target Sum",
+    "lcId": 494,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Decode Ways",
+    "lcId": 91,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Word Break (DP)",
+    "lcId": 139,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Best Time to Buy Stock with Cooldown",
+    "lcId": 309,
+    "difficulty": "MEDIUM",
+    "category": "DYNAMIC_PROGRAMMING",
+    "companies": "Google,Microsoft,Adobe,TCS",
+    "tags": "dynamic_programming"
+  },
+  {
+    "title": "Trapping Rain Water",
+    "lcId": 42,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Sliding Window Maximum",
+    "lcId": 239,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Largest Rectangle in Histogram",
+    "lcId": 84,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "lcId": 4,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Reverse Nodes in k-Group",
+    "lcId": 25,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Merge K Sorted Lists",
+    "lcId": 23,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "LRU Cache",
+    "lcId": 146,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "N-Queens",
+    "lcId": 51,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Sudoku Solver",
+    "lcId": 37,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Expression Add Operators",
+    "lcId": 282,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Binary Tree Maximum Path Sum",
+    "lcId": 124,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Serialize and Deserialize Binary Tree",
+    "lcId": 297,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Recover Binary Search Tree",
+    "lcId": 99,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Word Ladder",
+    "lcId": 127,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Word Ladder II",
+    "lcId": 126,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Alien Dictionary",
+    "lcId": 269,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Cheapest Flights Within K Stops",
+    "lcId": 787,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Path With Minimum Effort",
+    "lcId": 1631,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Swim in Rising Water",
+    "lcId": 778,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Critical Connections",
+    "lcId": 1192,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Edit Distance",
+    "lcId": 72,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Burst Balloons",
+    "lcId": 312,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Egg Dropping",
+    "lcId": 887,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Regex Matching",
+    "lcId": 10,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Wildcard Matching",
+    "lcId": 44,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Distinct Subsequences",
+    "lcId": 115,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Interleaving String",
+    "lcId": 97,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Maximal Square",
+    "lcId": 221,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Palindrome Partitioning II",
+    "lcId": 132,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Split Array With Same Average",
+    "lcId": 805,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Minimum Cost Tree From Leaf Values",
+    "lcId": 1130,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Graph Coloring",
+    "lcId": 9901,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "DP on Trees",
+    "lcId": 9902,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Segment Tree RMQ",
+    "lcId": 9903,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Trie Word Search II",
+    "lcId": 212,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "LFU Cache",
+    "lcId": 460,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Design Twitter",
+    "lcId": 355,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Smallest Range Covering K Lists",
+    "lcId": 632,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Sliding Window Median",
+    "lcId": 480,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "IPO",
+    "lcId": 502,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Minimum Spanning Tree",
+    "lcId": 9904,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Bellman Ford Variant",
+    "lcId": 9905,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Floyd Warshall Variant",
+    "lcId": 9906,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Tree DP Advanced",
+    "lcId": 9907,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Bitmask DP",
+    "lcId": 9908,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Meet in the Middle",
+    "lcId": 9909,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Heavy Light Decomposition",
+    "lcId": 9910,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "KMP Pattern Matching",
+    "lcId": 9911,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Z Algorithm",
+    "lcId": 9912,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Manacher's Algorithm",
+    "lcId": 9914,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Mo's Algorithm",
+    "lcId": 9915,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Persistent Segment Tree",
+    "lcId": 9916,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Euler Tour + RMQ",
+    "lcId": 9917,
+    "difficulty": "MEDIUM",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "DSU on Trees",
+    "lcId": 9918,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  },
+  {
+    "title": "Advanced Graph DP",
+    "lcId": 9919,
+    "difficulty": "HARD",
+    "category": "ADVANCED",
+    "companies": "Google,Microsoft,Amazon,TCS",
+    "tags": "advanced,hard"
+  }
+]

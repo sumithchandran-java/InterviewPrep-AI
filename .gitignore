@@ -1,0 +1,33 @@
+# ── Java / Maven ───────────────────────────────────────────
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# ── Node / Frontend ────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── IDE / OS ───────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Secrets / Environment ──────────────────────────────────
+.env
+*.env.local
+secrets/
+
+# ── Temp sandbox (code execution) ─────────────────────────
+backend/temp_sandbox/
